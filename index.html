@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI for Good Challenge | MSC 2027</title><meta name="description" content="Join the Berrien Math & Science Center student challenge. Use AI to help someone at home, at school or in your community by May 1, 2027.">
 <style>
 *{box-sizing:border-box}
-@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
 html{background:#000;color:#fff;color-scheme:dark;font:17px/1.6 "Helvetica Neue",Arial,sans-serif}
 body,figure,p,h1,h2,h3,blockquote{margin:0}
 nav,section,footer{width:min(89%,1280px);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:6vw}
@@ -135,4 +135,38 @@ const bar=document.querySelector('.sticky');
 function measureNav(){document.documentElement.style.setProperty('--nav-height',Math.ceil(bar.getBoundingClientRect().height)+'px')}
 measureNav();
 new ResizeObserver(measureNav).observe(bar);
+
+let scrollFrame=0;
+const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
+function stopScroll(){cancelAnimationFrame(scrollFrame);scrollFrame=0}
+for(const event of ['wheel','touchstart','pointerdown','keydown','popstate','resize']){
+  window.addEventListener(event,stopScroll,{passive:true});
+}
+document.addEventListener('click',event=>{
+  const link=event.target.closest('a[href^="#"]');
+  if(!link||event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.altKey||event.shiftKey||reducedMotion.matches)return;
+  const target=document.getElementById(link.hash.slice(1));
+  if(!target)return;
+  event.preventDefault();
+  stopScroll();
+  const start=window.scrollY;
+  const max=Math.max(0,document.documentElement.scrollHeight-innerHeight);
+  const end=Math.min(max,Math.max(0,start+target.getBoundingClientRect().top-bar.getBoundingClientRect().height));
+  const distance=end-start;
+  const duration=Math.min(1750,920+Math.abs(distance)*0.18);
+  if(location.hash!==link.hash)history.pushState(null,'',link.hash);
+  const begin=performance.now();
+  function step(now){
+    const t=Math.min(1,Math.max(0,(now-begin)/duration));
+    const ease=t*t*(3-2*t);
+    window.scrollTo(0,start+distance*ease);
+    if(t<1)scrollFrame=requestAnimationFrame(step);
+    else {
+      scrollFrame=0;
+      target.tabIndex=-1;
+      target.focus({preventScroll:true});
+    }
+  }
+  if(Math.abs(distance)>1)scrollFrame=requestAnimationFrame(step);
+});
 </script></html>
