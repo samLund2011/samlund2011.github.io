@@ -1,0 +1,112 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI for Good Challenge | MSC 2027</title><meta name="description" content="Join the Berrien Math & Science Center student challenge. Use AI to help someone at home, at school or in your community by May 1, 2027.">
+<style>
+*{box-sizing:border-box}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+html{background:#000;color:#fff;color-scheme:dark;font:17px/1.6 "Helvetica Neue",Arial,sans-serif}
+body,figure,p,h1,h2,h3,blockquote{margin:0}
+nav,section,footer{width:min(89%,1280px);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:6vw}
+nav,footer{gap:clamp(16px,2.6vw,42px);padding:22px 0;font-size:14px;font-weight:500}
+nav{border-bottom:1px solid #292929}
+a{color:inherit;text-decoration:none}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto;font-size:21px;font-weight:650;letter-spacing:-.05em}
+.star{font:36px/1 Arial}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:18px;border-radius:100px;background:white;color:black;font-weight:600;font-size:15px;padding:15px 23px;line-height:1.4;transition:background .2s,transform .2s}
+.btn:after{content:'↗';font-size:19px;line-height:1}
+nav .btn{padding:11px 19px}
+.btn:hover{background:#ddd;transform:translateY(-2px)}
+a:not(.btn):hover,summary:hover{text-decoration:underline;text-underline-offset:5px}
+section{padding:clamp(65px,8vw,128px) 0}
+article{flex:1;min-width:0}
+header section{gap:4%;padding:clamp(60px,7vw,112px) 0}
+small,figcaption{display:block;font:500 12px/1.6 ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:.1em}
+small{margin-bottom:24px}
+header small:before,#how>small:before{display:inline-block;content:'';width:7px;height:7px;background:white;border-radius:50%;margin-right:11px;vertical-align:2px}
+h1,h2,h3{font-weight:600;line-height:1;letter-spacing:-.062em;text-wrap:balance}
+h1{font-size:min(8.55vw,122px);line-height:.98;letter-spacing:-.075em}
+em{font-family:Georgia,serif;font-weight:400}
+h2{font-size:clamp(46px,5.3vw,80px)}
+h3{font-size:clamp(26px,2.2vw,34px);letter-spacing:-.04em;line-height:1.12}
+p{font-weight:400;letter-spacing:-.012em;text-wrap:pretty}
+header p{font-size:clamp(18px,1.45vw,22px);max-width:460px;margin:26px 0 32px;line-height:1.5}
+figure{width:46%}
+img{width:100%;height:auto;display:block;border-radius:14px}
+figcaption{display:flex;justify-content:space-between;margin-top:14px;font-size:11px}
+main,aside,#story,footer{border-top:1px solid #303030}
+.block{display:block}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:4vw;margin-top:52px}
+.steps article{border-top:1px solid #555;padding-top:20px}
+.steps small{margin-bottom:36px}
+h3+p,h2+p,details{margin-top:20px}
+aside{border-bottom:1px solid #303030;background:#090909}
+aside .btn,#story .btn{margin-top:28px}
+#story{border-top:0;border-bottom:1px solid #303030;align-items:flex-start}
+blockquote{font:italic clamp(36px,3.8vw,60px)/1.1 Georgia,serif;letter-spacing:-.045em;margin-bottom:24px}
+#story small{margin-bottom:10px}
+#story h2{font-size:42px}
+#story .btn{background:transparent;border:1px solid #777;color:white}
+#story .btn:hover{border-color:white}
+summary{cursor:pointer;font-weight:600;margin-bottom:22px}
+details p+p{margin-top:16px}
+#fridgerx article+article{padding:clamp(24px,3vw,50px);border-radius:16px;border:1px solid #333;background:#0a0a0a}
+svg{margin-bottom:20px}
+footer{padding:32px 0}
+@media(max-width:950px){nav{flex-wrap:wrap;gap:16px 24px}nav a:not(.brand,.btn){order:3}nav:before{content:'';order:2;width:100%;height:0;margin:-8px 0}header section{display:block}figure{width:100%;margin-top:42px}h1{font-size:15vw}header p{max-width:560px}.steps{grid-template-columns:1fr;gap:32px}.steps small{margin-bottom:16px}}
+@media(max-width:760px){section{display:block;padding:55px 0}section:not(.block) article+article{margin-top:38px}nav{gap:16px 8px;font-size:clamp(11px,2.9vw,14px)}nav .btn{margin:0;font-size:13px;padding:10px 15px}.brand{font-size:19px}small,figcaption{font-size:10px}footer{font-size:12px}header section{padding:46px 0}header p{margin:22px 0 26px}#story .btn,aside .btn{font-size:14px;padding:14px 17px;gap:10px}}
+
+.sticky{position:sticky;top:0;z-index:20;background:#000;border-bottom:1px solid #292929}
+.sticky nav{border:0;padding-block:14px}
+html{scroll-padding-top:var(--nav-height,80px)}
+@media(max-width:950px){.sticky nav{padding-block:10px}html{scroll-padding-top:100px}}
+
+#flc{border-top:1px solid #303030}
+#flc p+p{margin-top:16px}
+#flc a{text-decoration:underline;text-underline-offset:5px}
+#flc figure{width:41%;max-width:460px;margin:0 auto}
+@media(max-width:950px){#flc{display:block}#flc figure{width:100%;margin:32px auto 0}}
+@media(max-width:520px){nav a:not(.btn,.brand){font-size:clamp(10px,2.85vw,13px);letter-spacing:-.03em;white-space:nowrap}nav{column-gap:4px}}
+
+#stanford{border-top:1px solid #303030;display:block}
+#stanford .intro{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center}
+#stanford figure{width:100%;margin:0}
+#stanford h2{font-size:clamp(40px,4.6vw,68px)}
+#stanford h3{margin:32px 0 16px}
+#stanford p+p{margin-top:16px}
+#stanford a{text-decoration:underline;text-underline-offset:4px}
+#stanford .course{display:grid;grid-template-columns:1fr 1.4fr;gap:5vw;margin-top:56px;border-top:1px solid #444;padding-top:36px}
+#stanford .course h3{margin-top:0}
+#stanford dl{margin:0}#stanford dt{font-weight:bold}#stanford dd{margin:4px 0 18px;border-bottom:1px solid #303030;padding-bottom:18px}
+@media(max-width:950px){#stanford .intro,#stanford .course{grid-template-columns:1fr;gap:32px}}
+@media(max-width:600px){.sticky nav{display:grid;grid-template-columns:repeat(3,1fr);gap:9px 4px}.brand{grid-column:1/3}.sticky nav .btn{grid-row:1;grid-column:3;justify-self:end;white-space:nowrap;padding:8px 12px}.sticky nav a:not(.brand,.btn){font-size:12px;text-align:center}}
+#stanford .project{margin-top:32px;padding:22px 0 0;border-top:1px solid #444}#stanford .project p{max-width:800px}</style>
+<div id="top"></div><div class="sticky"><nav><a class="brand" href="#top"><span class="star">✳</span> AI for Good</a><a href="#how">How it works</a><a href="#leaders">Student leaders</a><a href="#story">Our story</a><a href="#fridgerx">FridgeRX</a><a href="#flc">FLC 2026</a><a href="#stanford">Stanford</a><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdvLfIOlsMQQkvVxnxgAg9Ur822B3swkLUNLBmvb8QgD96KQg/viewform">Sign up</a></nav></div>
+<header><section><article><small>Berrien Math &amp; Science Center · 2027</small><h1>AI for <em>Good</em><br>Challenge</h1><p>Who could use a hand? Pick a problem at home, at school or in your community and use AI to help solve it.</p><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdvLfIOlsMQQkvVxnxgAg9Ur822B3swkLUNLBmvb8QgD96KQg/viewform">Join the challenge</a></article><figure><img src="awards.jpg" alt="Four students holding certificates alongside a presenter at awards night" width="1600" height="1200"><figcaption><span>MSC Awards Night</span><span>2026 ★</span></figcaption></figure></section></header>
+<main><section class="block" id="how"><small>Entries due May 1, 2027</small><h2>How it works</h2><div class="steps">
+<article><small>01 / Choose</small><h3>Start with someone</h3><p>Ask a classmate, family member or neighbor what would make their day easier. A project that helps one person counts.</p></article>
+<article><small>02 / Create</small><h3>Try an idea with AI</h3><p>Past winners built custom study guides, created a learning resource for MSC students, raised cancer awareness and helped recycle computers.</p></article>
+<article><small>03 / Share</small><h3>Show what changed</h3><p>Submit one Google Slide or a short paragraph by <b>May 1, 2027</b>. Explain what you made, how you used AI and who benefited. Mr. Walker will judge projects and present awards at MSC Awards Night.</p></article></div></section>
+<aside><section id="leaders"><article><small>For MSC students</small><h2>Bring it to your high school.</h2></article><article><p>Become an AI Student Leader and introduce the challenge at your school. You’ll get an email template to ask your principal or counselor for approval, a printable flyer and scripts for morning announcements.</p><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdvLfIOlsMQQkvVxnxgAg9Ur822B3swkLUNLBmvb8QgD96KQg/viewform">Sign up as a student leader</a></article></section></aside>
+<section id="story"><article><blockquote>“So why not use AI to help make our community or school better?”</blockquote><small>Samuel Lundberg · Founder</small><a class="btn" href="https://www.wndu.com/2026/04/09/niles-high-school-student-launches-ai-good-challenge/" target="_blank" rel="noopener noreferrer">Watch Sam’s WNDU interview</a></article><article><small>Our story / Niles, Michigan</small><h2>How it started</h2><p>As a freshman at Niles High School, Samuel Lundberg created the AI for Good Challenge with support from Student Council and the Berrien Math &amp; Science Center. Students from three area high schools signed up in the pilot year.</p><details><summary>Read the launch story</summary><h3>Niles Teen Launches “AI for Good” Challenge to Inspire Student Innovation</h3><p>NILES, Mich. — Just before spring break, Niles High School’s Student Council helped launch a new student-led initiative challenging classmates to use artificial intelligence for something bigger than schoolwork — making a real impact in their community.</p><p>The effort, called the “AI for Good Challenge,” was created by freshman Samuel Lundberg, a Niles High School Student Council member who also attends the Berrien Math &amp; Science Center. The challenge invites students to use AI tools to create projects that address real-world issues.</p><p>“As high school students, we are already using AI all the time — for homework help, studying for tests, or even improving in sports,” Lundberg said. “So why not use AI to help make our community or school better?”</p><p>The challenge is open-ended by design. Students are asked to use AI in any way to address an issue they care about whether at home, at school or in the broader community and submit their projects this spring.</p><p>In its pilot year, the initiative is already gaining traction. Lundberg said students from three area high schools, including Niles, have signed up to participate. Early project ideas range from improving study strategies and repurposing old electronics to reduce e-waste, to raising awareness about cancer and other causes.</p><p>For those unsure where to begin, Lundberg suggests starting simple.</p><p>“Ask AI for ideas, and I bet you’ll get a few that really work,” he said.</p><p>Lundberg is also participating in the challenge himself. His project focuses on raising awareness for multiple myeloma, a rare blood cancer. Using AI tools, he has developed poster concepts and social media messaging to help spread awareness.</p><p>“I didn’t use AI to think for me,” he said. “It helped me find facts to compliment my own ideas.”</p><p>Lundberg said the current school year serves as a test run, with plans to expand the challenge in the future.</p><p>“AI is becoming more powerful every day,” he said. “Students have a choice, they learn how to use it in meaningful ways, or risk being left behind by those who do.”</p><p>His message reflects a broader shift happening in local classrooms. Last fall, more than 1000 teachers from across Berrien County participated in a professional development workshop that included sessions focused on artificial intelligence and how it can be used in schools.</p><p>He also credited Niles High School Student Council advisors and teachers at the Berrien Math &amp; Science Center for supporting the initiative and helping bring the idea to life.</p></details></article></section><div><section id="fridgerx"><article><small>★ Congressional App Challenge winner</small><h2>Fridge<em>RX</em></h2><p>Samuel Lundberg won the Congressional App Challenge with FridgeRX, an app he built to help older adults keep track of medical appointments and coordinate with family.</p></article><article><svg width="54" height="54" viewBox="0 0 54 54" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" aria-hidden="true"><rect x="4" y="9" width="46" height="41" rx="7"/><path d="M4 20H50M15 4V14M39 4V14"/><path fill="white" stroke="none" d="M27 44L17 34C10 25 23 21 27 29C31 21 44 25 37 34Z"/></svg><h3>From a paper note to a calendar</h3><p>Take a photo of a handwritten note or printed appointment card. FridgeRX reads the text so you can check and correct the details, save a calendar event or share the appointment with someone who can come along.</p></article></section></div><section id="flc"><article>
+<small>Niles BPA · October 26, 2026</small>
+<h2>FLC <em>2026</em></h2>
+<p>Our Niles High School Business Professionals of America officers traveled to East Lansing with our advisor, Matt Herm, for <a href="https://www.michiganbpa.org/flc" target="_blank" rel="noopener noreferrer">Michigan BPA’s Fall Leadership Conference</a>.</p>
+<p>Michigan State University’s Broad College of Business hosted the event. Workshops led by Michigan BPA’s State Executive Council gave us a chance to meet officers from other schools and bring new ideas back to our chapter in Niles.</p>
+</article><figure><img src="flc-2026.jpg" width="768" height="1024" alt="Niles BPA officers and advisor Matt Herm taking a group selfie in an elevator"><figcaption><span>Niles BPA</span><span>East Lansing · 2026</span></figcaption></figure></section><section id="stanford">
+<div class="intro"><article><small>Medical AI · Summer 2026</small>
+<h2>Stanford <em>AI4ALL</em></h2>
+<p>I spent two weeks at <a href="https://ai4all.spcs.stanford.edu/ai4all-program-details" target="_blank" rel="noopener noreferrer">Stanford AI4ALL</a>, a residential program hosted by Stanford’s Institute for Human-Centered Artificial Intelligence (HAI) and Stanford Pre-Collegiate Studies. I joined the Medical AI research group.</p>
+<h3>Catch It Early: Melanoma</h3>
+<p>How much could we teach a melanoma detector with just 60 labeled training images? For our final challenge, we started with pretrained models and compared their predictions on a separate set of 1,000 skin lesion images.</p>
+<p>In our July 30 presentation, we reported a test AUC of <strong>0.96</strong> for our combined model. In about 96% of pairs drawn from our test set, the model gave the malignant image a higher score than the benign one. That’s a measure of ranking, not diagnostic accuracy.</p>
+</article><figure><img src="stanford-ai4all.jpg" alt="A group selfie with my friends at Stanford AI4ALL" width="1024" height="768" loading="lazy"><figcaption><span>Friends at Stanford</span><span>AI4ALL · 2026</span></figcaption></figure></div>
+<details class="project"><summary>Inside our detector and app</summary><p>We compared a convolutional neural network called ResNet-18 with a vision transformer, which breaks an image into patches. We also used Grad-CAM heat maps to see which parts of a photo influenced a prediction.</p><p>Our prototype displayed a risk label and probability. We explored how changing the cutoff for a positive result affected false alarms and missed cases. The app was a student research project and couldn’t diagnose melanoma.</p></details><div class="course"><article><small>Inside the program</small><h3>Lectures and case studies</h3><p>Alongside Stanford faculty lectures on computer science and AI, our Medical AI group explored five problems. Each raised a different question about how people might use a model’s predictions.</p>
+<p>One question came up in our own project, too. Did our detector work equally well for everyone? We saw differences across skin tones and looked at how lighting and camera quality could affect results. That made us question how well our results would hold up on photos taken outside our test set.</p></article>
+<dl><dt>01 &nbsp; Chest X-rays</dt><dd>What happens when a model misses a finding or flags something that isn’t there?</dd>
+<dt>02 &nbsp; Cardiac risk</dt><dd>How can we check whether predictions based on patient data are fair across groups?</dd>
+<dt>03 &nbsp; Health misinformation</dt><dd>Can changing the wording of a claim change how an AI evaluates it?</dd>
+<dt>04 &nbsp; Breast biopsies</dt><dd>When should a model say “I don’t know” and ask for human review?</dd>
+<dt>05 &nbsp; Heart rhythms</dt><dd>Can a model recognize irregular rhythms in ECG recordings from patients it hasn’t seen before?</dd></dl></div></section></main><footer>MSC · AI for Good Challenge 2027<a href="#top">Back to top ↑</a></footer><script>
+const bar=document.querySelector('.sticky');
+function measureNav(){document.documentElement.style.setProperty('--nav-height',Math.ceil(bar.getBoundingClientRect().height)+'px')}
+measureNav();
+new ResizeObserver(measureNav).observe(bar);
+</script></html>
