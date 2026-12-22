@@ -89,8 +89,19 @@ html{scroll-padding-top:var(--nav-height,80px)}
 #contact a:hover span{text-decoration:underline;text-underline-offset:4px}
 #contact svg{flex:none;margin:0;width:22px;height:22px}
 @media(max-width:760px){#contact address{margin-top:32px;font-size:16px}}
+
+.sticky nav .contact-link{font-weight:700;text-decoration:underline;text-underline-offset:5px}
+@media(min-width:951px){.sticky nav{gap:clamp(10px,1.5vw,28px);white-space:nowrap}}
+@media(max-width:950px){.sticky nav .contact-link{order:0}}
+@media(max-width:600px){
+.sticky nav:before{display:none}
+.sticky nav .brand{grid-column:1;grid-row:1;white-space:nowrap;font-size:clamp(14px,4vw,19px);gap:5px}
+.sticky nav .star{font-size:24px}
+.sticky nav .contact-link{grid-row:1;grid-column:2;justify-self:end;margin-right:4px}
+.sticky nav .btn{gap:4px;padding:8px 10px}
+}
 </style>
-<div id="top"></div><div class="sticky"><nav><a class="brand" href="#top"><span class="star">✳</span> AI for Good</a><a href="#how">How it works</a><a href="#leaders">Student leaders</a><a href="#story">Our story</a><a href="#fridgerx">FridgeRX</a><a href="#flc">FLC 2026</a><a href="#stanford">Stanford</a><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdvLfIOlsMQQkvVxnxgAg9Ur822B3swkLUNLBmvb8QgD96KQg/viewform">Sign up</a></nav></div>
+<div id="top"></div><div class="sticky"><nav><a class="brand" href="#top"><span class="star">✳</span> AI for Good</a><a href="#how">How it works</a><a href="#leaders">Student leaders</a><a href="#story">Our story</a><a href="#fridgerx">FridgeRX</a><a href="#flc">FLC 2026</a><a href="#stanford">Stanford</a><a class="contact-link" href="#contact">Contact</a><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdvLfIOlsMQQkvVxnxgAg9Ur822B3swkLUNLBmvb8QgD96KQg/viewform">Sign up</a></nav></div>
 <header><section><article><small>Berrien Math &amp; Science Center · 2027</small><h1>AI for <em>Good</em><br>Challenge</h1><p>Who could use a hand? Pick a problem at home, at school or in your community and use AI to help solve it.</p><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdvLfIOlsMQQkvVxnxgAg9Ur822B3swkLUNLBmvb8QgD96KQg/viewform">Join the challenge</a></article><figure><img src="awards.jpg" alt="Four students holding certificates alongside a presenter at awards night" width="1600" height="1200"><figcaption><span>MSC Awards Night</span><span>2026 ★</span></figcaption></figure></section></header>
 <main><section class="block" id="how"><small>Entries due May 1, 2027</small><h2>How it works</h2><div class="steps">
 <article><small>01 / Choose</small><h3>Start with someone</h3><p>Ask a classmate, family member or neighbor what would make their day easier. A project that helps one person counts.</p></article>
